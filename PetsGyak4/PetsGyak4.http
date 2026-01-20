@@ -1,0 +1,6 @@
+@PetsGyak4_HostAddress = http://localhost:5134
+
+GET {{PetsGyak4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
